@@ -1,6 +1,13 @@
 # taller-challenge
 Taller challenge repository
 
+# Pending
+- I couldn't test the service with supabase. 
+- Add metrics
+- Add a pipline
+- Dockerize the service
+- Improve the test, should be 80% min coverage
+
 ## Events API
 
 POST /events
@@ -73,7 +80,3 @@ CREATE TABLE IF NOT EXISTS events (
 - `internal/domain`: Domain models and services
 - `internal/infraestructure/postgres`: DB connection and repositories
 
-## PENDING
-- Add metrics
-- Add a pipline
-- Dockerize the service
